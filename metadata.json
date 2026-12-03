@@ -1,0 +1,6 @@
+{
+  "name": "MovieFlix",
+  "description": "Movie & Web Series Torrent Download & Official YouTube Trailer Platform with Cloudflare R2, Supabase, and Admin Management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
